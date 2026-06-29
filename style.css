@@ -1,0 +1,112 @@
+:root {
+    --background: #f0f4ff;
+    --text-color: #1a1a2e;
+    --primary: #6c63ff;
+    --primary-hover: #5a52d5;
+    --card-bg: #ffffff;
+    --border: #e0e0e0;
+    --error: #ff4444;
+}
+
+[data-theme="dark"] {
+    --background: #1a1a2e;
+    --text-color: #f0f4ff;
+    --primary: #9d97ff;
+    --primary-hover: #b8b3ff;
+    --card-bg: #2d2d44;
+    --border: #444466;
+    --error: #ff6666;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text-color);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+nav {
+    background-color: var(--card-bg);
+    border-bottom: 2px solid var(--border);
+}
+
+#habitInput {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border-color: var(--border);
+}
+
+#habitInput:focus {
+    border-color: var(--primary);
+}
+
+#addBtn {
+    background-color: var(--primary);
+    color: white;
+}
+
+#addBtn:hover {
+    background-color: var(--primary-hover);
+}
+
+#themeToggle {
+    color: var(--text-color);
+    border-color: var(--border);
+}
+
+#habitList li {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+#habitList li:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.15);
+}
+
+.completeBtn {
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.completeBtn:hover {
+    background-color: #16a34a;
+}
+
+.deleteBtn {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    margin-left: 8px;
+}
+
+.deleteBtn:hover {
+    background-color: #dc2626;
+}
+
+#error {
+    color: var(--error);
+}
+
+.btn-group {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}

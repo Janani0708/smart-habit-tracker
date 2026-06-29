@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Habit Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen transition-all duration-300">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center p-4 shadow-md">
+        <h1 class="text-2xl font-bold">🎯 Smart Habit Tracker</h1>
+        <button id="themeToggle" 
+            class="px-4 py-2 rounded-full border-2 font-medium transition-all duration-300">
+            🌙 Dark Mode
+        </button>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="max-w-2xl mx-auto mt-10 px-4">
+
+        <!-- Input Section -->
+        <div class="flex gap-2 mb-2">
+            <input 
+                type="text" 
+                id="habitInput" 
+                placeholder="Enter a habit..." 
+                class="flex-1 px-4 py-2 rounded-lg border-2 outline-none transition-all duration-300"
+            />
+            <button id="addBtn" 
+                class="px-6 py-2 rounded-lg font-semibold transition-all duration-300">
+                + Add
+            </button>
+        </div>
+
+        <!-- Error Message -->
+        <p id="error" class="text-red-500 text-sm mb-4"></p>
+
+        <!-- Habit List -->
+        <ul id="habitList" class="flex flex-col gap-3"></ul>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
