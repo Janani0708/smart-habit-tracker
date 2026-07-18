@@ -1,0 +1,72 @@
+/* ---------- Loading spinner ---------- */
+.loading-state {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  padding: var(--space-lg) 0;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Empty state ---------- */
+.empty-state {
+  text-align: center;
+  padding: var(--space-2xl) var(--space-lg);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-secondary);
+}
+
+.empty-state-icon {
+  font-size: var(--font-size-2xl);
+  margin-bottom: var(--space-sm);
+  opacity: 0.6;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: var(--font-size-sm);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .dashboard {
+    padding: var(--space-xl) var(--space-md);
+  }
+
+  .habit-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .habit-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  .habit-actions {
+    width: 100%;
+  }
+
+  .habit-actions .btn {
+    flex: 1;
+  }
+
+  .auth-card {
+    padding: var(--space-lg) var(--space-md);
+  }
+}

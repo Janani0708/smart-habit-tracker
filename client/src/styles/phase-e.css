@@ -1,0 +1,17 @@
+.nl-habit-input {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+  margin-bottom: var(--space-md);
+}
+
+.nl-habit-input input {
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .nl-habit-input {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

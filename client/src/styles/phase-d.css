@@ -1,0 +1,103 @@
+/* ---------- Stats bar ---------- */
+.stats-bar {
+  display: flex;
+  gap: var(--space-xl);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+/* ---------- Habit item layout (updated for meta + week grid) ---------- */
+.habit-item {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.habit-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  width: 100%;
+}
+
+.habit-name {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+.habit-meta {
+  display: flex;
+  gap: var(--space-lg);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.habit-actions {
+  align-self: flex-end;
+}
+
+/* ---------- Week grid ---------- */
+.week-grid {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.week-day {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.week-day.completed {
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .stats-bar {
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+  }
+
+  .habit-actions {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .habit-actions .btn {
+    flex: 1;
+  }
+}

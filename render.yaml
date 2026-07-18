@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: smart-habit-tracker-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGO_URI
+        sync: false # set manually in Render dashboard — never commit real secrets
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: USE_MOCK_AI
+        value: "true"
+      - key: NODE_ENV
+        value: production
+      - key: CLIENT_URL
+        sync: false # set to your deployed Vercel URL once you have it
